@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Hamid Fazal's Psychiatry Case Scenario Series - OCD Case Study</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-main: #0B0F19;
+            --bg-card: #151D30;
+            --bg-card-hover: #1E2942;
+            --text-main: #E2E8F0;
+            --text-muted: #94A3B8;
+            --teal-accent: #0D9488;
+            --teal-light: #14B8A6;
+            --gold-highlight: #D97706;
+            --gold-light: #F59E0B;
+            --danger: #EF4444;
+            --border-color: #23304D;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            padding: 0;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        p, li {
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        .narrative {
+            font-family: 'Lora', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #CBD5E1;
+            border-left: 3px solid var(--teal-accent);
+            padding-left: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem;
+        }
+
+        /* Hero Branding Section */
+        .hero {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            border-bottom: 1px solid var(--border-color);
+            padding: 3.5rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #FFFFFF;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--teal-light);
+            font-weight: 500;
+        }
+
+        .case-main-title {
+            font-size: 2rem;
+            margin-top: 1.5rem;
+            color: var(--gold-light);
+        }
+
+        /* Author Profile Card */
+        .author-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: -2rem auto 3rem auto;
+            max-width: 900px;
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 10;
+        }
+
+        .author-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--teal-accent);
+            flex-shrink: 0;
+        }
+
+        .author-info h3 {
+            font-size: 1.4rem;
+            color: #FFFFFF;
+        }
+
+        .author-info .credentials {
+            font-size: 0.95rem;
+            color: var(--teal-light);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .author-info .bio {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .badges-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .badge {
+            background-color: rgba(13, 148, 136, 0.15);
+            color: var(--teal-light);
+            border: 1px solid rgba(13, 148, 136, 0.3);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .author-quote {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            font-size: 0.9rem;
+            color: var(--gold-light);
+        }
+
+        /* Main Case Structure Layout */
+        .case-section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.25rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: #FFFFFF;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .meta-badge {
+            font-size: 0.85rem;
+            padding: 0.35rem 0.85rem;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        .tier-intermediate { background-color: rgba(217, 119, 6, 0.15); color: var(--gold-light); border: 1px solid rgba(217, 119, 6, 0.3); }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.25rem 0;
+        }
+
+        th, td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: rgba(35, 48, 77, 0.4);
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .flagged-row {
+            background-color: rgba(239, 68, 68, 0.08);
+        }
+        .flagged-text {
+            color: var(--danger);
+            font-weight: 600;
+        }
+
+        /* Collapsible Elements */
+        details {
+            background-color: rgba(35, 48, 77, 0.25);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        details[open] {
+            background-color: rgba(35, 48, 77, 0.4);
+            border-color: var(--teal-accent);
+        }
+
+        summary {
+            padding: 1rem 1.25rem;
+            font-weight: 600;
+            color: #FFFFFF;
+            cursor: pointer;
+            outline: none;
+            user-select: none;
+        }
+
+        details summary:hover {
+            color: var(--teal-light);
+        }
+
+        .details-content {
+            padding: 1.25rem;
+            border-top: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+        }
+
+        /* Interactive Elements / Buttons */
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .choice-btn {
+            background-color: rgba(35, 48, 77, 0.6);
+            border: 1px solid var(--border-color);
+            color: var(--text-main);
+            padding: 1rem 1.25rem;
+            border-radius: 8px;
+            text-align: left;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .choice-btn:hover {
+            background-color: var(--bg-card-hover);
+            border-color: var(--gold-highlight);
+        }
+
+        .choice-btn.selected {
+            border-color: var(--teal-light);
+            background-color: rgba(13, 148, 136, 0.15);
+        }
+
+        .reveal-btn {
+            background-color: var(--teal-accent);
+            color: #FFFFFF;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.2s ease;
+            margin-top: 1rem;
+        }
+
+        .reveal-btn:hover {
+            background-color: var(--teal-light);
+        }
+
+        .reveal-box {
+            display: none;
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background-color: rgba(15, 23, 42, 0.6);
+            border-left: 4px solid var(--gold-highlight);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Quiz Specifics */
+        .quiz-question {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .quiz-options {
+            display: grid;
+            gap: 0.5rem;
+            margin-top: 0.75rem;
+        }
+
+        .quiz-option {
+            background-color: rgba(35, 48, 77, 0.4);
+            border: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .quiz-option:hover {
+            background-color: var(--bg-card-hover);
+        }
+
+        .quiz-option.correct {
+            background-color: rgba(16, 185, 129, 0.15) !important;
+            border-color: #10B981 !important;
+        }
+
+        .quiz-option.incorrect {
+            background-color: rgba(239, 68, 68, 0.15) !important;
+            border-color: var(--danger) !important;
+        }
+
+        .quiz-explanation {
+            display: none;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+            padding-left: 0.5rem;
+        }
+
+        /* Callout / Highlight Boxes */
+        .callout-box {
+            background-color: rgba(217, 119, 6, 0.08);
+            border-left: 4px solid var(--gold-highlight);
+            padding: 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+        }
+
+        /* Flowchart Sequence */
+        .flowchart-sequence {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .flowchart-step {
+            background-color: rgba(15, 23, 42, 0.5);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            position: relative;
+        }
+
+        .flowchart-step::after {
+            content: "↓";
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--border-color);
+            font-size: 1.2rem;
+            display: none;
+        }
+
+        .flowchart-step:not(:last-child)::after {
+            display: block;
+        }
+
+        .flowchart-step-title {
+            font-weight: 600;
+            color: var(--teal-light);
+            margin-bottom: 0.25rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0F172A;
+            border-top: 1px solid var(--border-color);
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 4rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 768px) {
+            .author-card {
+                flex-direction: column;
+                text-align: center;
+                margin-top: -1rem;
+            }
+            .badges-container {
+                justify-content: center;
+            }
+            .section-title {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Branding Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Dr. Hamid Fazal's Psychiatry Case Scenario Series</h1>
+            <p>Understanding Psychiatry Through Clinical Reasoning, Evidence, and Compassionate Care</p>
+            <div class="case-main-title">Case Study: The Prison of Certainty</div>
+        </div>
+    </header>
+
+    <!-- Author Profile Card -->
+    <section class="container">
+        <div class="author-card">
+            <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" class="author-img">
+            <div class="author-info">
+                <h3>Dr. Hamid Fazal</h3>
+                <div class="credentials">MBBS, ECFMG Certified, PGD (Nutrition)</div>
+                <p class="bio">Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Psychiatry, Critical Care Medicine, Community Mental Health, Cognitive Aging and Dementia, Chronic Kidney Disease and Dialysis Care, Clinical Nutrition, and Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based practice, and compassionate patient-centered care.</p>
+                <div class="badges-container">
+                    <span class="badge">Psychiatry</span>
+                    <span class="badge">Community Mental Health</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                </div>
+                <div class="author-quote">"Understanding Psychiatry through clinical reasoning, evidence, and compassionate care."</div>
+            </div>
+        </div>
+
+        <!-- 1. Case Header -->
+        <div class="case-section">
+            <div class="section-title">
+                <span>Clinical Presentation</span>
+                <span class="meta-badge tier-intermediate">Difficulty: Intermediate (PGY-2-3)</span>
+            </div>
+            <p><strong>Patient Profile:</strong> 28-year-old female | Outpatient Psychiatry Clinic | Est. Completion Time: 20 mins</p>
+            <div class="narrative">
+                "As clinicians, we must look past the obvious diagnostic markers. When a patient presents with progressive, exhausting isolation, the line between overvalued ideas, psychotic breakdown, and severe anxiety can seem incredibly thin. Let's walk through this clinical progression together to dissect the underlying mechanisms."
+            </div>
+        </div>
+
+        <!-- 2. History -->
+        <div class="case-section">
+            <h2 class="section-title">Clinical History</h2>
+            <p><strong>Chief Complaint:</strong> Severe, unremitting anxiety and intense preoccupation with contamination, causing her to spend up to 4 hours per day cleaning her hands and living space.</p>
+            
+            <p style="margin-top: 1rem;"><strong>History of Present Illness (HPI):</strong><br>
+            A 28-year-old female software engineer presents accompanied by her partner. For the past 14 months, she has experienced progressive distress regarding environmental toxins and microscopic pathogens. She reports an intrusive, persistent dread that she will inadvertently poison herself or her loved ones if her hands are not completely 'pure'. To mitigate this anxiety, she has established rigid washing protocols, scrubbed down using concentrated antiseptic liquids, and entirely restricted guests from visiting their apartment.</p>
+            
+            <p class="callout-box">
+                <strong>Pertinent Nuance:</strong> The patient notes that she *knows* logically the risk is low, but the emotional distress remains intolerable unless the routine is executed precisely. However, over the past month, she reports becoming increasingly depressed, stating 'maybe the chemicals really are tracking into my room through the air vents.' <span style="color: var(--gold-light); font-weight:600;">(Take note of this shift in level of insight).</span>
+            </p>
+
+            <p style="margin-top: 0.5rem;"><strong>Deliberate Confounder:</strong> She also reports mild palpitations, heat intolerance, and an unintentional 8-pound weight loss over the past 3 months. She attributes this to her constant state of motion while cleaning.</p>
+
+            <p style="margin-top: 1rem;"><strong>Medical & Social History:</strong>
+            <br>• <strong>PMH/PSH:</strong> None. No prior psychiatric hospitalizations or diagnoses.
+            <br>• <strong>Medications:</strong> Multivitamins, over-the-counter skin creams for severe bilateral contact dermatitis.
+            <br>• <strong>Allergies:</strong> NKDA.
+            <br>• <strong>Family History:</strong> Mother treated for a "severe washing habit" but never formally diagnosed. Maternal uncle diagnosed with Bipolar I Disorder.
+            <br>• <strong>Social Context:</strong> Lives with her supportive partner in Karachi. Reports immense work stress prior to symptom onset due to a major software release cycle. No history of substance use.</p>
+        </div>
+
+        <!-- 3 & 4. Vitals & Physical Exam -->
+        <div class="case-section">
+            <h2 class="section-title">Vitals & Physical Examination</h2>
+            
+            <h3>Vital Signs</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Patient Value</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Blood Pressure</td>
+                        <td>122/78 mmHg</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr class="flagged-row">
+                        <td>Heart Rate</td>
+                        <td>104 bpm</td>
+                        <td class="flagged-text">Tachycardia</td>
+                    </tr>
+                    <td>Respiratory Rate</td>
+                        <td>16 breaths/min</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr>
+                        <td>Temperature</td>
+                        <td>37.1 °C (98.8 °F)</td>
+                        <td>Afebrile</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin-top: 2rem;">Physical & Mental Status Exam (MSE)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>System / Domain</th>
+                        <th>Clinical Findings</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="flagged-row">
+                        <td><strong>Dermatologic</strong></td>
+                        <td class="flagged-text">Bilateral hands and forearms exhibit profound erythema, scaling, and deep, painful fissuring consistent with severe irritant contact dermatitis from repetitive chemical exposure.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cardiovascular</strong></td>
+                        <td>Symmetric, mild sinus tachycardia. No murmurs or gallops. Normal capillary refill.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MSE: Appearance & Behavior</strong></td>
+                        <td>Anxious expression, scanning the room. Avoids touching the examination desk or door handle. Hands kept clasped tightly together.</td>
+                    </tr>
+                    <tr class="flagged-row">
+                        <td><strong>MSE: Thought Content</strong></td>
+                        <td class="flagged-text">Prominent intrusive thoughts regarding toxic elements. No clear systemic, bizarre delusions. Active suicidal ideation is denied.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>MSE: Insight & Judgment</strong></td>
+                        <td>Fair to poor. Acknowledges that others don't wash as much, but insists her circumstances warrant extreme caution to remain 'absolutely safe.'</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 5. Initial Labs -->
+        <div class="case-section">
+            <h2 class="section-title">Initial Laboratory Diagnostics</h2>
+            <p>Initial labs were ordered to safely rule out systemic, metabolic, or endocrine mimics of hyper-anxious presentation metrics.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Lab Test</th>
+                        <th>Patient Value</th>
+                        <th>Reference Range</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hemoglobin</td>
+                        <td>13.2 g/dL</td>
+                        <td>12.0–15.5 g/dL</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr>
+                        <td>WBC Count</td>
+                        <td>6,500 /µL</td>
+                        <td>4,500–11,000 /µL</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr>
+                        <td>Serum Sodium</td>
+                        <td>139 mEq/L</td>
+                        <td>135–145 mEq/L</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr class="flagged-row">
+                        <td>TSH</td>
+                        <td>0.12 mIU/L</td>
+                        <td>0.40–4.50 mIU/L</td>
+                        <td class="flagged-text">Suppressed</td>
+                    </tr>
+                    <tr class="flagged-row">
+                        <td>Free T4</td>
+                        <td>2.1 ng/dL</td>
+                        <td>0.8–1.8 ng/dL</td>
+                        <td class="flagged-text">Elevated</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 6. Interactive Differential Diagnosis -->
+        <div class="case-section">
+            <h2 class="section-title">Interactive Differential Diagnosis</h2>
+            <p style="margin-bottom: 1rem;">Explore the differential framing. Expand each block to evaluate the clinical reasoning weight:</p>
+            
+            <details>
+                <summary>1. Obsessive-Compulsive Disorder (OCD) with Fair/Poor Insight</summary>
+                <div class="details-content">
+                    <p><strong>Supporting Evidence:</strong> Classic presentation of intrusive, ego-dystonic or ego-congruent obsessions (contamination dread) paired with structured, time-consuming compulsions (washing for hours) aimed at neutralising the distress. Somatic dermatological indicators confirm behavioral output severity.</p>
+                    <p><strong>Refuting Evidence:</strong> The recent statement about chemicals tracking through air vents suggests a potential evolution toward delusional/psychotic intensities, complicating the picture.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>2. Primary Hyperthyroidism (Thyrotoxicosis)</summary>
+                <div class="details-content">
+                    <p><strong>Supporting Evidence:</strong> Suppressed TSH, elevated free T4, persistent resting tachycardia, heat intolerance, and weight loss are highly consistent with an endocrine driver of psychomotor acceleration and severe anxiety states.</p>
+                    <p><strong>Refuting Evidence:</strong> Hyperthyroidism causes generalized anxiety and panic features, but it rarely generates highly structured, specialized, bizarre ritualistic compulsions like 4-hour washing rituals.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>3. Schizophrenia / Early Prodromal Psychosis</summary>
+                <div class="details-content">
+                    <p><strong>Supporting Evidence:</strong> Social withdrawal, odd ideas regarding ventilation systems, and fixed behavior patterns could represent early persecutory or somatic delusions.</p>
+                    <p><strong>Refuting Evidence:</strong> She retains a degree of insight into her behaviors, lacks formal thought disorder, negative symptoms, or hallucinations, and remains functional in her professional output.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- 7. Workup Decision Point -->
+        <div class="case-section">
+            <h2 class="section-title">Workup Decision Point</h2>
+            <p>Given the concurrent presence of biochemical hyperthyroidism and distinct obsessive-compulsive architecture, what is your most appropriate immediate diagnostic next step?</p>
+            
+            <div class="btn-group">
+                <button class="choice-btn" onclick="selectWorkup(this, 'A')"><strong>Option A:</strong> Immediately initiate high-dose SSRI therapy (e.g., Fluoxetine 40mg daily) to target the distressing compulsions before checking further labs.</button>
+                <button class="choice-btn" onclick="selectWorkup(this, 'B')"><strong>Option B:</strong> Order an anti-TSH receptor antibody panel (TRAb) and a radioactive iodine uptake scan (RAIU) to clarify the etiology of thyrotoxicosis.</button>
+                <button class="choice-btn" onclick="selectWorkup(this, 'C')"><strong>Option C:</strong> Immediately prescribe Olanzapine 5mg at night to treat emerging delusional beliefs and prevent psychotic decompensation.</button>
+            </div>
+            
+            <button class="reveal-btn" onclick="revealSection('workup-reveal')">Submit Decision & Review Rationale</button>
+
+            <div id="workup-reveal" class="reveal-box">
+                <h4 style="color:var(--gold-light); margin-bottom:0.5rem;">Clinical Rationale Breakdown:</h4>
+                <p><strong>Correct Path: Option B.</strong> It is imperative to determine if her hyperthyroidism is due to an autonomous process like Graves' Disease or if it is secondary/transient. Initiating high-dose psychiatric medications without optimizing autonomic/endocrine stability can worsen tachycardia and mask medical etiologies.</p>
+                <p style="margin-top:0.5rem;"><strong>Why not A?</strong> While SSRIs are first-line for OCD, high initial doses can temporarily increase anxiety and worsen systemic hyperadrenergic symptoms in an unchecked hyperthyroid state.</p>
+            </div>
+        </div>
+
+        <!-- 8. Escalating Results -->
+        <div class="case-section">
+            <h2 class="section-title">Escalating Clinical Results</h2>
+            <p>The workup results return as follows:</p>
+            <ul>
+                <li><strong>Anti-TSH Receptor Antibodies (TRAb):</strong> Negative.</li>
+                <li><strong>Radioactive Iodine Uptake (RAIU):</strong> Low uptake scattered homogeneously throughout the gland.</li>
+                <li><strong>Thyroglobulin levels:</strong> Elevated.</li>
+                <li><strong>Clinical Update:</strong> On targeted interview, the patient admits she began secretively consuming an over-the-counter "Metabolic Cleansing & Pure Thyroid" supplement she sourced online 4 months ago, believing it would help 'detoxify her bloodstream' from environmental pathogens. The supplement is found to contain high levels of exogenous T3/T4 thyroid extracts.</li>
+            </ul>
+            <div class="narrative" style="margin-top:1rem;">
+                "This is a classic modern presentation: *Factitious Thyrotoxicosis / Exogenous Thyroid Supplementation* secondary to her underlying OCD contamination obsession. Her somatic symptoms were driven by the pills, which were themselves driven by her psychiatric illness."
+            </div>
+        </div>
+
+        <!-- 9. Final Diagnosis Reveal -->
+        <div class="case-section">
+            <h2 class="section-title">Final Diagnosis</h2>
+            <details>
+                <summary>Click to view Final Integrated Diagnosis and Reasoning Chain</summary>
+                <div class="details-content">
+                    <h3 style="color: var(--teal-light); margin-bottom: 0.5rem;">Obsessive-Compulsive Disorder (OCD) with Poor Insight, complicated by Exogenous Thyrotoxicosis secondary to somatic contamination obsessions.</h3>
+                    <p><strong>Reasoning Chain:</strong> The primary psychiatric driver is OCD. Her obsession with purity led her to consume unverified health supplements marketed for detoxification. The thyroid extracts contained within the supplement induced a state of biochemical thyrotoxicosis, which clinically manifested as sinus tachycardia, weight loss, and an exacerbation of baseline somatic anxiety, mimicking a primary endocrine or psychotic disorder.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- 10. Management Plan -->
+        <div class="case-section">
+            <h2 class="section-title">Comprehensive Management Plan</h2>
+            
+            <!-- Severity Score Table Integrated -->
+            <h3 style="margin-top:1rem;">Clinical Stratification (Y-BOCS Severity Scale)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Scale Used</th>
+                        <th>Patient Score</th>
+                        <th>Classification</th>
+                        <th>Management Impact</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Yale-Brown Obsessive Compulsive Scale (Y-BOCS)</strong></td>
+                        <td>31 / 40</td>
+                        <td style="color:var(--danger); font-weight:600;">Severe OCD</td>
+                        <td>Indicates necessity for combination therapy (High-dose Pharmacotherapy + Evidence-based Psychotherapy).</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="flowchart-sequence">
+                <div class="flowchart-step">
+                    <div class="flowchart-step-title">Phase 1: Immediate Endocrine Stabilization</div>
+                    <p>Discontinue the over-the-counter 'detox' supplements immediately. Initiate Propropanol 20-40mg orally up to three times daily to control hyperadrenergic symptoms (tachycardia, tremors) and provide peripheral block of T4-to-T3 conversion.</p>
+                </div>
+                <div class="flowchart-step">
+                    <div class="flowchart-step-title">Phase 2: Targeted Psychiatric Pharmacotherapy</div>
+                    <p>Initiate a Selective Serotonin Reuptake Inhibitor (SSRI) such as Sertraline at 50mg daily, safely titrating upwards every 1-2 weeks toward typical higher OCD therapeutic target doses (up to 200mg/day) as thyroid function normalizes.</p>
+                </div>
+                <div class="flowchart-step">
+                    <div class="flowchart-step-title">Phase 3: Psychotherapy & Dermatological Support</div>
+                    <p>Enroll patient in structured Cognitive Behavioral Therapy (CBT) focusing on <strong>Exposure and Response Prevention (ERP)</strong>. Provide topical emollient support and barrier repair creams for the hand dermatitis, reinforcing that healing requires stopping the washing behavior.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 11. Teaching Points -->
+        <div class="case-section">
+            <h2 class="section-title">Teaching Points & Clinical Pearls</h2>
+            <ul style="padding-left: 1.5rem;">
+                <li style="margin-bottom: 0.75rem;"><strong>The Trapped Insight:</strong> In severe OCD, insight is dynamic. As anxiety escalates, ideas can shift from ego-dystonic to near-delusional intensity, which may mimic primary schizophrenia. Check the logic stream carefully.</li>
+                <li style="margin-bottom: 0.75rem;"><strong>Exogenous Confounders:</strong> Always review non-prescription medications, herbal remedies, and 'detox' compounds. Patients with contamination obsessions are highly vulnerable to targeted internet health marketing.</li>
+                <li style="margin-bottom: 0.75rem;"><strong>Cognitive Error (Anchoring Bias):</strong> Anchoring solely on the suppressed TSH might lead a clinician to dismiss the OCD as mere hyperthyroid anxiety. Treating the thyroid alone would completely fail to address the behaviors driving the pill ingestion.</li>
+                <li style="margin-bottom: 0.75rem;"><strong>OCD Dosing Metrics:</strong> Remember that treating OCD effectively with SSRIs routinely requires significantly higher doses (e.g., Fluoxetine 60-80mg, Sertraline 200mg) and longer treatment trials (8-12 weeks) than standard Major Depressive Disorder.</li>
+            </ul>
+        </div>
+
+        <!-- 12. Self-Assessment -->
+        <div class="case-section">
+            <h2 class="section-title">Self-Assessment Quiz</h2>
+            
+            <div class="quiz-question">
+                <p><strong>Q1: What is the gold-standard psychotherapeutic approach for the management of severe Obsessive-Compulsive Disorder?</strong></p>
+                <div class="quiz-options">
+                    <div class="quiz-option" onclick="checkQuiz(this, false, 'erp-exp')">A) Psychodynamic Insight-Oriented Therapy</div>
+                    <div class="quiz-option" onclick="checkQuiz(this, true, 'erp-exp')">B) Exposure and Response Prevention (ERP)</div>
+                    <div class="quiz-option" onclick="checkQuiz(this, false, 'erp-exp')">C) Dialectical Behavior Therapy (DBT) mindfulness protocols</div>
+                </div>
+                <div id="erp-exp" class="quiz-explanation"><strong>Correct Answer: B.</strong> Exposure and Response Prevention (ERP) systematically exposes the patient to the feared stimulus (contamination) while actively preventing the neutralizing compulsion (washing), breaking the reinforcement cycle.</div>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>Q2: Why was a beta-blocker chosen as the initial step rather than antithyroid medications (e.g., Methimazole) in this patient?</strong></p>
+                <div class="quiz-options">
+                    <div class="quiz-option" onclick="checkQuiz(this, false, 'thyroid-exp')">A) Methimazole is strictly contraindicated in patients with underlying psychiatric illnesses.</div>
+                    <div class="quiz-option" onclick="checkQuiz(this, false, 'thyroid-exp')">B) Beta-blockers treat the severe hand dermatitis directly.</div>
+                    <div class="quiz-option" onclick="checkQuiz(this, true, 'thyroid-exp')">C) The thyrotoxicosis was factitious (exogenous), meaning there is no excess thyroid synthesis to block within the gland.</div>
+                </div>
+                <div id="thyroid-exp" class="quiz-explanation"><strong>Correct Answer: C.</strong> Because the RAIU scan showed low uptake and the source was exogenous supplement ingestion, Methimazole would be completely ineffective. Beta-blockers manage symptoms while the exogenous hormone clears the system.</div>
+            </div>
+        </div>
+
+        <!-- 13. References -->
+        <div class="case-section">
+            <h2 class="section-title">Evidence-Based References</h2>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">
+                1. American Psychiatric Association. (2023). <em>Practice Guideline for the Treatment of Patients with Obsessive-Compulsive Disorder</em>.<br>
+                2. Ross, D. S., et al. (2016). 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. <em>Thyroid</em>, 26(10), 1343-1421.<br>
+                3. Storch, E. A., et al. (2010). Assessment of insight in obsessive-compulsive disorder: A review. <em>Behaviour Research and Therapy</em>, 48(4), 287-293.
+            </p>
+        </div>
+    </section>
+
+    <!-- 14. Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Dr. Hamid Fazal's Lecture Series Dashboard • Built for Clinical Reasoning Excellence</p>
+            <p style="font-size:0.8rem; margin-top:0.5rem; color:#475569;">All cases are constructed purely for medical education purposes and modeled following standard diagnostic guidelines.</p>
+        </div>
+    </footer>
+
+    <script>
+        function selectWorkup(btn, option) {
+            // Deselect other buttons in group
+            const buttons = btn.parentElement.querySelectorAll('.choice-btn');
+            buttons.forEach(b => b.classList.remove('selected'));
+            // Select current
+            btn.classList.add('selected');
+        }
+
+        function revealSection(id) {
+            document.getElementById(id).style.display = 'block';
+        }
+
+        function checkQuiz(element, isCorrect, explanationId) {
+            const parent = element.parentElement;
+            const options = parent.querySelectorAll('.quiz-option');
+            
+            // Clear prior styling
+            options.forEach(opt => {
+                opt.classList.remove('correct', 'incorrect');
+            });
+
+            if (isCorrect) {
+                element.classList.add('correct');
+            } else {
+                element.classList.add('incorrect');
+            }
+
+            // Show explanation
+            document.getElementById(explanationId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
+
